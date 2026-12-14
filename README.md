@@ -11,7 +11,11 @@
 
 ---
 
-## 1. Публикация сайта на GitHub Pages (бесплатно)
+## 1. Публикация сайта на GitHub Pages
+
+**Уже сделано:** сайт опубликован по адресу **<https://tsevenkov.github.io/questions/>**. Репозиторий публичный, GitHub Pages настроен на ветку `master`, папку `/ (root)`.
+
+Если переносите проект в другой репозиторий или включаете Pages заново:
 
 1. **Сделайте репозиторий публичным** — на бесплатном тарифе GitHub Pages работает только для публичных репозиториев:
    **Settings → General → внизу Danger zone → Change repository visibility → Change to public**.
